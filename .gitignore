@@ -1,2 +1,4 @@
+.idea
+.venv
 fraudDataset.csv
 InventoryDataset.csv
