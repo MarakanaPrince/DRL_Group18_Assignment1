@@ -1,4 +1,6 @@
 .idea
 .venv
+assets
 fraudDataset.csv
 InventoryDataset.csv
+DP1.ipynb
